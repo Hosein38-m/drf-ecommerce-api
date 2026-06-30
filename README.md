@@ -8,15 +8,23 @@ The project is structured with a dedicated apps directory to maintain clean and 
 
 store/
 ├── apps/
+
 │   ├── accounts/    # Custom user model & authentication (JWT)
+
 │   ├── carts/       # Cart management and cart items logic
+
 │   ├── products/    # Product catalog and dynamic categories
+
 │   ├── orders/      # Invoice snapshots, order transitions & status management
+
 │   ├── dicounts/     # Advanced business constraint coupon validations
+
 │   ├── reviews/     # Product rating system with strict ownership permissions
+
 │   └── payments/    # Gateway financial transaction logging & secure callbacks
-│
+
 ├── store/           # Project configuration directory (settings.py, urls.py)
+
 └── manage.py
 
 ## Features
